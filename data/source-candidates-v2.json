@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:12:23.595199+00:00",
+  "generated_at": "2026-12-10T21:10:35.372409+00:00",
   "status": "STAGING_ONLY_NOT_EVIDENCE",
   "source_total": 23,
   "metadata_ok": 10,
@@ -151,7 +151,7 @@
       "status": "metadata_ok",
       "title": "Banche dati e statistiche | Prefettura - Ufficio Territoriale del Governo di Roma",
       "meta_description": "",
-      "last_modified": "Fri, 04 Dec 2026 06:12:15 GMT",
+      "last_modified": "Thu, 10 Dec 2026 21:10:29 GMT",
       "published_meta": "",
       "theft_keyword_in_metadata": false,
       "ready_for_event_publication": false
