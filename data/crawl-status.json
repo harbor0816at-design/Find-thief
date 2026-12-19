@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:58:35.857040+00:00",
+  "generated_at": "2026-12-19T12:28:40.706645+00:00",
   "sources": [
     {
       "name": "ICGC Crime map",
@@ -14,10 +14,8 @@
       "name": "Pickpockets.live",
       "url": "https://pickpockets.live/",
       "rights": "license-required-for-events",
-      "status": "ok",
-      "http_status": 200,
-      "page_title": "pickpockets.live is under construction",
-      "reason": "HTML metadata only; not a licensed event dataset"
+      "status": "skipped",
+      "reason": "cannot verify robots.txt: URLError"
     },
     {
       "name": "PickpocketMaps",
