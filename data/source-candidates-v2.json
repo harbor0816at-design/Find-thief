@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-24T12:45:10.419211+00:00",
+  "generated_at": "2026-12-31T13:21:22.102046+00:00",
   "status": "STAGING_ONLY_NOT_EVIDENCE",
   "source_total": 23,
-  "metadata_ok": 9,
+  "metadata_ok": 10,
   "sources": [
     {
       "source_key": "uk-police",
@@ -62,7 +62,11 @@
       "url": "https://portaldades.ajuntament.barcelona.cat/es/estad%C3%ADsticas/pij2di5bf9",
       "source_kind": "official_statistics",
       "collection_method": "metadata_only",
-      "status": "robots_unavailable_fail_closed",
+      "status": "metadata_ok",
+      "title": "Portal Barcelona Dades",
+      "meta_description": "",
+      "last_modified": "Mon, 28 Dec 2026 10:51:29 GMT",
+      "published_meta": "",
       "theft_keyword_in_metadata": false,
       "ready_for_event_publication": false
     },
@@ -147,7 +151,7 @@
       "status": "metadata_ok",
       "title": "Banche dati e statistiche | Prefettura - Ufficio Territoriale del Governo di Roma",
       "meta_description": "",
-      "last_modified": "Thu, 24 Dec 2026 12:45:02 GMT",
+      "last_modified": "Thu, 31 Dec 2026 13:21:14 GMT",
       "published_meta": "",
       "theft_keyword_in_metadata": false,
       "ready_for_event_publication": false
